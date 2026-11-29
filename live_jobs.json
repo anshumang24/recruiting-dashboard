@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T06:02:57.568867+00:00",
+ "generated": "2026-11-29T15:29:53.248187+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:45.258465+00:00",
+   "checked": "2026-11-29T15:26:33.659768+00:00",
    "total": 406,
    "count": 0,
    "jobs": []
@@ -18,7 +18,7 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:48.508631+00:00",
+   "checked": "2026-11-29T15:26:37.169458+00:00",
    "total": 42,
    "count": 0,
    "jobs": []
@@ -29,7 +29,7 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:48.680267+00:00",
+   "checked": "2026-11-29T15:26:37.411488+00:00",
    "total": 2891,
    "count": 0,
    "jobs": []
@@ -40,7 +40,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:48.774916+00:00",
+   "checked": "2026-11-29T15:26:37.530456+00:00",
    "total": 33,
    "count": 0,
    "jobs": []
@@ -51,7 +51,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:48.865900+00:00",
+   "checked": "2026-11-29T15:26:37.645075+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -62,7 +62,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T05:59:49.645531+00:00",
+   "checked": "2026-11-29T15:26:39.590193+00:00",
    "total": 105,
    "count": 0,
    "jobs": []
@@ -73,7 +73,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:00:18.524360+00:00",
+   "checked": "2026-11-29T15:27:09.467154+00:00",
    "total": 332,
    "count": 2,
    "jobs": [
@@ -81,14 +81,14 @@
      "title": "Global Markets Rotational Launch Program2027 - Associate Analyst, Account Management - Riyadh, Saudi Arabia",
      "location": "Riyadh, Saudi Arabia",
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-2",
-     "posted": "Posted 19 Days Ago",
+     "posted": "Posted 20 Days Ago",
      "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-2"
     },
     {
      "title": "Associate Consultant, Launch Program 2027 \u2013 Saudi Arabia",
      "location": "Riyadh, Saudi Arabia",
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-2",
-     "posted": "Posted 19 Days Ago",
+     "posted": "Posted 20 Days Ago",
      "id": "/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-2"
     }
    ]
@@ -99,7 +99,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:00:27.093000+00:00",
+   "checked": "2026-11-29T15:27:18.888814+00:00",
    "total": 187,
    "count": 0,
    "jobs": []
@@ -110,8 +110,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:00:57.641528+00:00",
-   "total": 297,
+   "checked": "2026-11-29T15:27:49.736020+00:00",
+   "total": 300,
    "count": 0,
    "jobs": []
   },
@@ -121,7 +121,7 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:01:17.267204+00:00",
+   "checked": "2026-11-29T15:28:09.402212+00:00",
    "total": 416,
    "count": 0,
    "jobs": []
@@ -132,7 +132,7 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:01:37.615124+00:00",
+   "checked": "2026-11-29T15:28:31.681315+00:00",
    "total": 275,
    "count": 0,
    "jobs": []
@@ -143,7 +143,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:01:42.031873+00:00",
+   "checked": "2026-11-29T15:28:36.144558+00:00",
    "total": 14,
    "count": 4,
    "jobs": [
@@ -151,7 +151,7 @@
      "title": "Global Markets Rotational Launch Program2027 - Associate Analyst, Account Management - Riyadh, Saudi Arabia",
      "location": "Riyadh, Saudi Arabia",
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-1",
-     "posted": "Posted 19 Days Ago",
+     "posted": "Posted 20 Days Ago",
      "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Account-Management_R-284589-1"
     },
     {
@@ -165,7 +165,7 @@
      "title": "Associate Consultant, Launch Program 2027 \u2013 Saudi Arabia",
      "location": "Riyadh, Saudi Arabia",
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-1",
-     "posted": "Posted 19 Days Ago",
+     "posted": "Posted 20 Days Ago",
      "id": "/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-1"
     },
     {
@@ -183,7 +183,7 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:02:12.303078+00:00",
+   "checked": "2026-11-29T15:29:08.614034+00:00",
    "total": 385,
    "count": 0,
    "jobs": []
@@ -194,8 +194,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:02:37.424959+00:00",
-   "total": 319,
+   "checked": "2026-11-29T15:29:33.230593+00:00",
+   "total": 321,
    "count": 0,
    "jobs": []
   },
@@ -205,7 +205,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-11-29T06:02:57.568849+00:00",
+   "checked": "2026-11-29T15:29:53.248170+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
