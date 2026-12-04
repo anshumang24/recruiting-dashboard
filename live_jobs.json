@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T07:38:16.553217+00:00",
+ "generated": "2026-12-04T20:28:35.904891+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:05.303244+00:00",
+   "checked": "2026-12-04T20:25:16.095909+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -18,7 +18,7 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:24.052499+00:00",
+   "checked": "2026-12-04T20:25:34.597008+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -29,8 +29,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:24.479119+00:00",
-   "total": 3322,
+   "checked": "2026-12-04T20:25:34.783818+00:00",
+   "total": 3372,
    "count": 0,
    "jobs": []
   },
@@ -40,7 +40,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:24.587184+00:00",
+   "checked": "2026-12-04T20:25:34.861153+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -51,7 +51,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:24.702953+00:00",
+   "checked": "2026-12-04T20:25:34.919385+00:00",
    "total": 36,
    "count": 0,
    "jobs": []
@@ -62,8 +62,8 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:25.506354+00:00",
-   "total": 103,
+   "checked": "2026-12-04T20:25:35.775767+00:00",
+   "total": 107,
    "count": 0,
    "jobs": []
   },
@@ -73,8 +73,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:44.335020+00:00",
-   "total": 0,
+   "checked": "2026-12-04T20:26:08.033961+00:00",
+   "total": 140,
    "count": 0,
    "jobs": []
   },
@@ -84,7 +84,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:35:58.409698+00:00",
+   "checked": "2026-12-04T20:26:21.902759+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -95,7 +95,7 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:36:12.468206+00:00",
+   "checked": "2026-12-04T20:26:35.797239+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -106,8 +106,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:36:36.348405+00:00",
-   "total": 106,
+   "checked": "2026-12-04T20:26:54.314495+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -117,8 +117,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:36:55.773616+00:00",
-   "total": 169,
+   "checked": "2026-12-04T20:27:16.004375+00:00",
+   "total": 160,
    "count": 0,
    "jobs": []
   },
@@ -128,7 +128,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:37:19.209310+00:00",
+   "checked": "2026-12-04T20:27:39.075397+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -139,7 +139,7 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:37:37.947790+00:00",
+   "checked": "2026-12-04T20:27:57.537738+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -150,8 +150,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:37:57.847245+00:00",
-   "total": 145,
+   "checked": "2026-12-04T20:28:17.332768+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -161,7 +161,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T07:38:16.553200+00:00",
+   "checked": "2026-12-04T20:28:35.904875+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
