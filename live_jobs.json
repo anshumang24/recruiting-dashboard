@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:28:35.904891+00:00",
+ "generated": "2026-12-05T06:30:37.581189+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:16.095909+00:00",
-   "total": 0,
+   "checked": "2026-12-05T06:26:36.904454+00:00",
+   "total": 422,
    "count": 0,
    "jobs": []
   },
@@ -18,10 +18,18 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:34.597008+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-05T06:27:00.946552+00:00",
+   "total": 36,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate/Operational Technology Analyst",
+     "location": "Charlotte, NC",
+     "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617",
+     "posted": "Posted 2 Days Ago",
+     "id": "/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617"
+    }
+   ]
   },
   {
    "id": "spacex",
@@ -29,8 +37,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:34.783818+00:00",
-   "total": 3372,
+   "checked": "2026-12-05T06:27:01.424291+00:00",
+   "total": 3360,
    "count": 0,
    "jobs": []
   },
@@ -40,7 +48,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:34.861153+00:00",
+   "checked": "2026-12-05T06:27:01.567273+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -51,7 +59,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:34.919385+00:00",
+   "checked": "2026-12-05T06:27:01.645399+00:00",
    "total": 36,
    "count": 0,
    "jobs": []
@@ -62,7 +70,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:25:35.775767+00:00",
+   "checked": "2026-12-05T06:27:02.452107+00:00",
    "total": 107,
    "count": 0,
    "jobs": []
@@ -73,8 +81,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:26:08.033961+00:00",
-   "total": 140,
+   "checked": "2026-12-05T06:27:38.174965+00:00",
+   "total": 101,
    "count": 0,
    "jobs": []
   },
@@ -84,8 +92,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:26:21.902759+00:00",
-   "total": 0,
+   "checked": "2026-12-05T06:27:59.456539+00:00",
+   "total": 66,
    "count": 0,
    "jobs": []
   },
@@ -95,7 +103,7 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:26:35.797239+00:00",
+   "checked": "2026-12-05T06:28:13.590095+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -106,8 +114,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:26:54.314495+00:00",
-   "total": 0,
+   "checked": "2026-12-05T06:28:43.131324+00:00",
+   "total": 149,
    "count": 0,
    "jobs": []
   },
@@ -117,8 +125,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:27:16.004375+00:00",
-   "total": 160,
+   "checked": "2026-12-05T06:29:02.798158+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -128,10 +136,18 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:27:39.075397+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-05T06:29:21.675331+00:00",
+   "total": 4,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate Consultant, Launch Graduate Program 2027 - Taipei, Taiwan",
+     "location": "Taipei, Taiwan",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Taipei-Taiwan/Associate-Consultant--Launch-Graduate-Program-2027---Taipei--Taiwan_R-287569",
+     "posted": "Posted 30+ Days Ago",
+     "id": "/job/Taipei-Taiwan/Associate-Consultant--Launch-Graduate-Program-2027---Taipei--Taiwan_R-287569"
+    }
+   ]
   },
   {
    "id": "usbank",
@@ -139,8 +155,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:27:57.537738+00:00",
-   "total": 0,
+   "checked": "2026-12-05T06:29:48.489458+00:00",
+   "total": 87,
    "count": 0,
    "jobs": []
   },
@@ -150,8 +166,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:28:17.332768+00:00",
-   "total": 20,
+   "checked": "2026-12-05T06:30:18.620151+00:00",
+   "total": 127,
    "count": 0,
    "jobs": []
   },
@@ -161,7 +177,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-04T20:28:35.904875+00:00",
+   "checked": "2026-12-05T06:30:37.581174+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
