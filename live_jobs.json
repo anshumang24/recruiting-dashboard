@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:30:37.581189+00:00",
+ "generated": "2026-12-05T20:01:03.171282+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:26:36.904454+00:00",
-   "total": 422,
+   "checked": "2026-12-05T19:58:01.386575+00:00",
+   "total": 419,
    "count": 0,
    "jobs": []
   },
@@ -18,15 +18,15 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:00.946552+00:00",
-   "total": 36,
+   "checked": "2026-12-05T19:58:19.516877+00:00",
+   "total": 53,
    "count": 1,
    "jobs": [
     {
      "title": "Associate/Operational Technology Analyst",
      "location": "Charlotte, NC",
      "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617",
-     "posted": "Posted 2 Days Ago",
+     "posted": "Posted 3 Days Ago",
      "id": "/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617"
     }
    ]
@@ -37,8 +37,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:01.424291+00:00",
-   "total": 3360,
+   "checked": "2026-12-05T19:58:19.794111+00:00",
+   "total": 3363,
    "count": 0,
    "jobs": []
   },
@@ -48,7 +48,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:01.567273+00:00",
+   "checked": "2026-12-05T19:58:19.911038+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -59,7 +59,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:01.645399+00:00",
+   "checked": "2026-12-05T19:58:19.992913+00:00",
    "total": 36,
    "count": 0,
    "jobs": []
@@ -70,7 +70,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:02.452107+00:00",
+   "checked": "2026-12-05T19:58:20.810548+00:00",
    "total": 107,
    "count": 0,
    "jobs": []
@@ -81,8 +81,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:38.174965+00:00",
-   "total": 101,
+   "checked": "2026-12-05T19:58:47.584364+00:00",
+   "total": 53,
    "count": 0,
    "jobs": []
   },
@@ -92,8 +92,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:27:59.456539+00:00",
-   "total": 66,
+   "checked": "2026-12-05T19:59:01.445423+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -103,7 +103,7 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:28:13.590095+00:00",
+   "checked": "2026-12-05T19:59:15.269690+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -114,8 +114,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:28:43.131324+00:00",
-   "total": 149,
+   "checked": "2026-12-05T19:59:36.786486+00:00",
+   "total": 40,
    "count": 0,
    "jobs": []
   },
@@ -125,8 +125,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:29:02.798158+00:00",
-   "total": 20,
+   "checked": "2026-12-05T19:59:50.851047+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -136,8 +136,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:29:21.675331+00:00",
-   "total": 4,
+   "checked": "2026-12-05T20:00:10.361541+00:00",
+   "total": 2,
    "count": 1,
    "jobs": [
     {
@@ -155,8 +155,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:29:48.489458+00:00",
-   "total": 87,
+   "checked": "2026-12-05T20:00:28.794978+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -166,8 +166,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:30:18.620151+00:00",
-   "total": 127,
+   "checked": "2026-12-05T20:00:44.040332+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -177,7 +177,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-05T06:30:37.581174+00:00",
+   "checked": "2026-12-05T20:01:03.171265+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
