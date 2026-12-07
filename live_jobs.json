@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:00:55.968727+00:00",
+ "generated": "2026-12-07T06:43:38.801417+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:27.209384+00:00",
-   "total": 418,
+   "checked": "2026-12-07T06:40:30.789727+00:00",
+   "total": 417,
    "count": 0,
    "jobs": []
   },
@@ -18,8 +18,8 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:53.851338+00:00",
-   "total": 32,
+   "checked": "2026-12-07T06:40:41.251762+00:00",
+   "total": 7,
    "count": 1,
    "jobs": [
     {
@@ -37,8 +37,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:54.040129+00:00",
-   "total": 3361,
+   "checked": "2026-12-07T06:40:41.459244+00:00",
+   "total": 3364,
    "count": 0,
    "jobs": []
   },
@@ -48,7 +48,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:54.091494+00:00",
+   "checked": "2026-12-07T06:40:41.538608+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -59,7 +59,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:54.143317+00:00",
+   "checked": "2026-12-07T06:40:41.604927+00:00",
    "total": 36,
    "count": 0,
    "jobs": []
@@ -70,7 +70,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:57:54.951347+00:00",
+   "checked": "2026-12-07T06:40:42.540319+00:00",
    "total": 107,
    "count": 0,
    "jobs": []
@@ -81,8 +81,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:58:20.445911+00:00",
-   "total": 35,
+   "checked": "2026-12-07T06:41:01.036354+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -92,8 +92,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:58:39.565845+00:00",
-   "total": 20,
+   "checked": "2026-12-07T06:41:14.927481+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -103,8 +103,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:58:58.376270+00:00",
-   "total": 57,
+   "checked": "2026-12-07T06:41:27.012159+00:00",
+   "total": 37,
    "count": 0,
    "jobs": []
   },
@@ -114,8 +114,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:59:34.623249+00:00",
-   "total": 137,
+   "checked": "2026-12-07T06:41:45.460125+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -125,8 +125,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T19:59:48.438904+00:00",
-   "total": 0,
+   "checked": "2026-12-07T06:42:10.764762+00:00",
+   "total": 126,
    "count": 0,
    "jobs": []
   },
@@ -136,18 +136,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T20:00:04.422570+00:00",
-   "total": 4,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "Associate Consultant, Launch Graduate Program 2027 - Taipei, Taiwan",
-     "location": "Taipei, Taiwan",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Taipei-Taiwan/Associate-Consultant--Launch-Graduate-Program-2027---Taipei--Taiwan_R-287569",
-     "posted": "Posted 30+ Days Ago",
-     "id": "/job/Taipei-Taiwan/Associate-Consultant--Launch-Graduate-Program-2027---Taipei--Taiwan_R-287569"
-    }
-   ]
+   "checked": "2026-12-07T06:42:33.814306+00:00",
+   "total": 0,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "usbank",
@@ -155,8 +147,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T20:00:23.090204+00:00",
-   "total": 0,
+   "checked": "2026-12-07T06:43:02.805844+00:00",
+   "total": 160,
    "count": 0,
    "jobs": []
   },
@@ -166,8 +158,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T20:00:37.245985+00:00",
-   "total": 0,
+   "checked": "2026-12-07T06:43:20.269968+00:00",
+   "total": 154,
    "count": 0,
    "jobs": []
   },
@@ -177,7 +169,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-06T20:00:55.968712+00:00",
+   "checked": "2026-12-07T06:43:38.801404+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
