@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:43:38.801417+00:00",
+ "generated": "2026-12-08T01:29:51.077949+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:30.789727+00:00",
-   "total": 417,
+   "checked": "2026-12-08T01:26:39.789329+00:00",
+   "total": 400,
    "count": 0,
    "jobs": []
   },
@@ -18,15 +18,22 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:41.251762+00:00",
-   "total": 7,
-   "count": 1,
+   "checked": "2026-12-08T01:26:54.119484+00:00",
+   "total": 45,
+   "count": 2,
    "jobs": [
+    {
+     "title": "Associate Threat Analyst / Threat Analyst",
+     "location": "Charlotte, NC",
+     "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670",
+     "posted": "Posted Today",
+     "id": "/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670"
+    },
     {
      "title": "Associate/Operational Technology Analyst",
      "location": "Charlotte, NC",
      "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617",
-     "posted": "Posted 4 Days Ago",
+     "posted": "Posted 5 Days Ago",
      "id": "/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617"
     }
    ]
@@ -37,8 +44,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:41.459244+00:00",
-   "total": 3364,
+   "checked": "2026-12-08T01:26:54.473221+00:00",
+   "total": 3389,
    "count": 0,
    "jobs": []
   },
@@ -48,7 +55,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:41.538608+00:00",
+   "checked": "2026-12-08T01:26:54.575066+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -59,8 +66,8 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:41.604927+00:00",
-   "total": 36,
+   "checked": "2026-12-08T01:26:54.666824+00:00",
+   "total": 37,
    "count": 0,
    "jobs": []
   },
@@ -70,8 +77,8 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:40:42.540319+00:00",
-   "total": 107,
+   "checked": "2026-12-08T01:26:55.881173+00:00",
+   "total": 110,
    "count": 0,
    "jobs": []
   },
@@ -81,7 +88,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:41:01.036354+00:00",
+   "checked": "2026-12-08T01:27:14.779118+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -92,7 +99,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:41:14.927481+00:00",
+   "checked": "2026-12-08T01:27:28.992429+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -103,8 +110,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:41:27.012159+00:00",
-   "total": 37,
+   "checked": "2026-12-08T01:27:46.778328+00:00",
+   "total": 93,
    "count": 0,
    "jobs": []
   },
@@ -114,7 +121,7 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:41:45.460125+00:00",
+   "checked": "2026-12-08T01:28:05.687647+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -125,8 +132,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:42:10.764762+00:00",
-   "total": 126,
+   "checked": "2026-12-08T01:28:29.022934+00:00",
+   "total": 120,
    "count": 0,
    "jobs": []
   },
@@ -136,7 +143,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:42:33.814306+00:00",
+   "checked": "2026-12-08T01:28:52.633812+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -147,8 +154,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:43:02.805844+00:00",
-   "total": 160,
+   "checked": "2026-12-08T01:29:11.575481+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -158,8 +165,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:43:20.269968+00:00",
-   "total": 154,
+   "checked": "2026-12-08T01:29:31.984250+00:00",
+   "total": 163,
    "count": 0,
    "jobs": []
   },
@@ -169,13 +176,22 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-07T06:43:38.801404+00:00",
+   "checked": "2026-12-08T01:29:51.077929+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
   }
  ],
- "new_since_last_run": [],
+ "new_since_last_run": [
+  {
+   "company": "Duke Energy",
+   "title": "Associate Threat Analyst / Threat Analyst",
+   "location": "Charlotte, NC",
+   "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670",
+   "posted": "Posted Today",
+   "id": "/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670"
+  }
+ ],
  "errors": [],
  "manual_only": [
   {
