@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:51:01.567858+00:00",
+ "generated": "2026-12-09T03:23:30.274175+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:46:52.529010+00:00",
-   "total": 384,
+   "checked": "2026-12-09T03:20:31.250952+00:00",
+   "total": 388,
    "count": 0,
    "jobs": []
   },
@@ -18,25 +18,10 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:12.930173+00:00",
-   "total": 59,
-   "count": 2,
-   "jobs": [
-    {
-     "title": "Associate Threat Analyst / Threat Analyst",
-     "location": "Charlotte, NC",
-     "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670",
-     "posted": "Posted Yesterday",
-     "id": "/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670"
-    },
-    {
-     "title": "Associate/Operational Technology Analyst",
-     "location": "Charlotte, NC",
-     "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617",
-     "posted": "Posted 6 Days Ago",
-     "id": "/job/Charlotte-NC/Associate-Operational-Technology-Analyst_R42617"
-    }
-   ]
+   "checked": "2026-12-09T03:20:49.691865+00:00",
+   "total": 0,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "spacex",
@@ -44,8 +29,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:13.147113+00:00",
-   "total": 3386,
+   "checked": "2026-12-09T03:20:49.857482+00:00",
+   "total": 3401,
    "count": 0,
    "jobs": []
   },
@@ -55,7 +40,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:13.212940+00:00",
+   "checked": "2026-12-09T03:20:49.925909+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -66,7 +51,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:13.262507+00:00",
+   "checked": "2026-12-09T03:20:49.993275+00:00",
    "total": 36,
    "count": 0,
    "jobs": []
@@ -77,7 +62,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:14.024913+00:00",
+   "checked": "2026-12-09T03:20:50.898604+00:00",
    "total": 110,
    "count": 0,
    "jobs": []
@@ -88,7 +73,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:47:51.798459+00:00",
+   "checked": "2026-12-09T03:21:11.921409+00:00",
    "total": 112,
    "count": 1,
    "jobs": [
@@ -107,8 +92,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:48:18.567678+00:00",
-   "total": 115,
+   "checked": "2026-12-09T03:21:25.742426+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -118,8 +103,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:48:32.547773+00:00",
-   "total": 0,
+   "checked": "2026-12-09T03:21:39.903219+00:00",
+   "total": 50,
    "count": 0,
    "jobs": []
   },
@@ -129,8 +114,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:49:05.693921+00:00",
-   "total": 123,
+   "checked": "2026-12-09T03:21:58.495470+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -140,8 +125,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:49:28.257856+00:00",
-   "total": 38,
+   "checked": "2026-12-09T03:22:16.321535+00:00",
+   "total": 80,
    "count": 0,
    "jobs": []
   },
@@ -151,18 +136,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:49:33.722108+00:00",
-   "total": 3,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "Associate Consultant, Launch Program 2027 \u2013 Saudi Arabia",
-     "location": "Riyadh, Saudi Arabia",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-1",
-     "posted": "Posted Yesterday",
-     "id": "/job/Riyadh-Saudi-Arabia/Associate-Consultant--Launch-Program-2027---Saudi-Arabia_R-287588-1"
-    }
-   ]
+   "checked": "2026-12-09T03:22:39.352584+00:00",
+   "total": 0,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "usbank",
@@ -170,8 +147,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:50:11.073894+00:00",
-   "total": 187,
+   "checked": "2026-12-09T03:22:57.767861+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -181,8 +158,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:50:42.828585+00:00",
-   "total": 54,
+   "checked": "2026-12-09T03:23:11.676516+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -192,7 +169,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-08T17:51:01.567844+00:00",
+   "checked": "2026-12-09T03:23:30.274161+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
