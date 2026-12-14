@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:03:15.711116+00:00",
+ "generated": "2026-12-14T03:45:17.441509+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:11.533509+00:00",
-   "total": 400,
+   "checked": "2026-12-14T03:42:28.708526+00:00",
+   "total": 399,
    "count": 0,
    "jobs": []
   },
@@ -18,10 +18,18 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:30.151613+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-14T03:42:33.774676+00:00",
+   "total": 64,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate Threat Analyst / Threat Analyst",
+     "location": "Charlotte, NC",
+     "url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670",
+     "posted": "Posted 6 Days Ago",
+     "id": "/job/Charlotte-NC/Associate-Threat-Analyst---Threat-Analyst_R42670"
+    }
+   ]
   },
   {
    "id": "spacex",
@@ -29,8 +37,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:30.453750+00:00",
-   "total": 3481,
+   "checked": "2026-12-14T03:42:34.240675+00:00",
+   "total": 3484,
    "count": 0,
    "jobs": []
   },
@@ -40,7 +48,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:30.603293+00:00",
+   "checked": "2026-12-14T03:42:34.452522+00:00",
    "total": 40,
    "count": 0,
    "jobs": []
@@ -51,7 +59,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:30.645501+00:00",
+   "checked": "2026-12-14T03:42:34.607085+00:00",
    "total": 38,
    "count": 0,
    "jobs": []
@@ -62,8 +70,8 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:31.674042+00:00",
-   "total": 115,
+   "checked": "2026-12-14T03:42:35.513755+00:00",
+   "total": 117,
    "count": 0,
    "jobs": []
   },
@@ -73,8 +81,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:00:50.188762+00:00",
-   "total": 0,
+   "checked": "2026-12-14T03:42:53.273824+00:00",
+   "total": 52,
    "count": 0,
    "jobs": []
   },
@@ -84,7 +92,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:01:03.978453+00:00",
+   "checked": "2026-12-14T03:43:07.527056+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -95,8 +103,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:01:23.438790+00:00",
-   "total": 52,
+   "checked": "2026-12-14T03:43:23.316564+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -106,7 +114,7 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:01:41.960353+00:00",
+   "checked": "2026-12-14T03:43:42.236630+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -117,7 +125,7 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:02:01.402999+00:00",
+   "checked": "2026-12-14T03:43:57.415004+00:00",
    "total": 20,
    "count": 0,
    "jobs": []
@@ -128,7 +136,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:02:24.504239+00:00",
+   "checked": "2026-12-14T03:44:21.034418+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -139,7 +147,7 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:02:43.072754+00:00",
+   "checked": "2026-12-14T03:44:39.979987+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -150,8 +158,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:02:56.967551+00:00",
-   "total": 0,
+   "checked": "2026-12-14T03:44:58.519999+00:00",
+   "total": 161,
    "count": 0,
    "jobs": []
   },
@@ -161,7 +169,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-13T12:03:15.711101+00:00",
+   "checked": "2026-12-14T03:45:17.441489+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
