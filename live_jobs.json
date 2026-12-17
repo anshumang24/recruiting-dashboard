@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:35:03.166283+00:00",
+ "generated": "2026-12-17T21:54:43.803977+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,8 +7,8 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:31:36.250999+00:00",
-   "total": 386,
+   "checked": "2026-12-17T21:51:14.994023+00:00",
+   "total": 389,
    "count": 0,
    "jobs": []
   },
@@ -18,8 +18,8 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:00.428114+00:00",
-   "total": 20,
+   "checked": "2026-12-17T21:51:33.903609+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -29,8 +29,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:00.652321+00:00",
-   "total": 3562,
+   "checked": "2026-12-17T21:51:34.354247+00:00",
+   "total": 3561,
    "count": 0,
    "jobs": []
   },
@@ -40,8 +40,8 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:00.710970+00:00",
-   "total": 46,
+   "checked": "2026-12-17T21:51:34.478146+00:00",
+   "total": 47,
    "count": 0,
    "jobs": []
   },
@@ -51,8 +51,8 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:00.770268+00:00",
-   "total": 46,
+   "checked": "2026-12-17T21:51:34.564183+00:00",
+   "total": 47,
    "count": 0,
    "jobs": []
   },
@@ -62,7 +62,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:01.609553+00:00",
+   "checked": "2026-12-17T21:51:35.677933+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -73,9 +73,9 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:27.673631+00:00",
-   "total": 52,
-   "count": 1,
+   "checked": "2026-12-17T21:52:07.993863+00:00",
+   "total": 60,
+   "count": 2,
    "jobs": [
     {
      "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
@@ -83,6 +83,13 @@
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
      "posted": "Posted Today",
      "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
+    },
+    {
+     "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
+     "location": "Athens, Greece",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1",
+     "posted": "Posted 2 Days Ago",
+     "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1"
     }
    ]
   },
@@ -92,8 +99,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:32:52.763826+00:00",
-   "total": 140,
+   "checked": "2026-12-17T21:52:22.243223+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -103,7 +110,7 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:33:06.628282+00:00",
+   "checked": "2026-12-17T21:52:36.470755+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -114,8 +121,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:33:31.223632+00:00",
-   "total": 29,
+   "checked": "2026-12-17T21:52:55.212018+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -125,8 +132,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:33:52.444486+00:00",
-   "total": 160,
+   "checked": "2026-12-17T21:53:15.128265+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -136,17 +143,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:34:05.733339+00:00",
-   "total": 10,
-   "count": 2,
+   "checked": "2026-12-17T21:53:39.561666+00:00",
+   "total": 4,
+   "count": 1,
    "jobs": [
-    {
-     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
-     "location": "Riyadh, Saudi Arabia",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1",
-     "posted": "Posted Today",
-     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1"
-    },
     {
      "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
      "location": "Athens, Greece",
@@ -162,8 +162,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:34:30.619550+00:00",
-   "total": 20,
+   "checked": "2026-12-17T21:53:58.614679+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -173,8 +173,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:34:44.531916+00:00",
-   "total": 0,
+   "checked": "2026-12-17T21:54:24.720858+00:00",
+   "total": 183,
    "count": 0,
    "jobs": []
   },
@@ -184,13 +184,22 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T12:35:03.166266+00:00",
+   "checked": "2026-12-17T21:54:43.803962+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
   }
  ],
- "new_since_last_run": [],
+ "new_since_last_run": [
+  {
+   "company": "Mastercard",
+   "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
+   "location": "Athens, Greece",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1",
+   "posted": "Posted 2 Days Ago",
+   "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1"
+  }
+ ],
  "errors": [],
  "manual_only": [
   {
