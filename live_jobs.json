@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T04:58:49.178083+00:00",
+ "generated": "2026-12-17T12:35:03.166283+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:16.834165+00:00",
+   "checked": "2026-12-17T12:31:36.250999+00:00",
    "total": 386,
    "count": 0,
    "jobs": []
@@ -18,8 +18,8 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:35.402363+00:00",
-   "total": 0,
+   "checked": "2026-12-17T12:32:00.428114+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -29,8 +29,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:35.703839+00:00",
-   "total": 3544,
+   "checked": "2026-12-17T12:32:00.652321+00:00",
+   "total": 3562,
    "count": 0,
    "jobs": []
   },
@@ -40,7 +40,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:35.786383+00:00",
+   "checked": "2026-12-17T12:32:00.710970+00:00",
    "total": 46,
    "count": 0,
    "jobs": []
@@ -51,8 +51,8 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:35.847760+00:00",
-   "total": 43,
+   "checked": "2026-12-17T12:32:00.770268+00:00",
+   "total": 46,
    "count": 0,
    "jobs": []
   },
@@ -62,7 +62,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:36.689909+00:00",
+   "checked": "2026-12-17T12:32:01.609553+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -73,10 +73,18 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:55:55.216006+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-17T12:32:27.673631+00:00",
+   "total": 52,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
+     "location": "Riyadh, Saudi Arabia",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
+     "posted": "Posted Today",
+     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
+    }
+   ]
   },
   {
    "id": "nike",
@@ -84,8 +92,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:56:09.143611+00:00",
-   "total": 0,
+   "checked": "2026-12-17T12:32:52.763826+00:00",
+   "total": 140,
    "count": 0,
    "jobs": []
   },
@@ -95,8 +103,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:56:48.486272+00:00",
-   "total": 151,
+   "checked": "2026-12-17T12:33:06.628282+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -106,8 +114,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:57:07.048009+00:00",
-   "total": 0,
+   "checked": "2026-12-17T12:33:31.223632+00:00",
+   "total": 29,
    "count": 0,
    "jobs": []
   },
@@ -117,8 +125,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:57:34.954014+00:00",
-   "total": 93,
+   "checked": "2026-12-17T12:33:52.444486+00:00",
+   "total": 160,
    "count": 0,
    "jobs": []
   },
@@ -128,10 +136,25 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:57:58.152070+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-17T12:34:05.733339+00:00",
+   "total": 10,
+   "count": 2,
+   "jobs": [
+    {
+     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
+     "location": "Riyadh, Saudi Arabia",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1",
+     "posted": "Posted Today",
+     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1"
+    },
+    {
+     "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
+     "location": "Athens, Greece",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693",
+     "posted": "Posted 2 Days Ago",
+     "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693"
+    }
+   ]
   },
   {
    "id": "usbank",
@@ -139,8 +162,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:58:16.689528+00:00",
-   "total": 0,
+   "checked": "2026-12-17T12:34:30.619550+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -150,7 +173,7 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:58:30.592714+00:00",
+   "checked": "2026-12-17T12:34:44.531916+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -161,7 +184,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-17T04:58:49.178068+00:00",
+   "checked": "2026-12-17T12:35:03.166266+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
