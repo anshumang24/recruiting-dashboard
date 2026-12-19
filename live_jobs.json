@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:43:04.694627+00:00",
+ "generated": "2026-12-19T04:14:43.156735+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:39:54.566907+00:00",
+   "checked": "2026-12-19T04:11:15.531106+00:00",
    "total": 396,
    "count": 2,
    "jobs": [
@@ -33,8 +33,8 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:19.754902+00:00",
-   "total": 40,
+   "checked": "2026-12-19T04:11:26.541951+00:00",
+   "total": 65,
    "count": 0,
    "jobs": []
   },
@@ -44,8 +44,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:19.911154+00:00",
-   "total": 3582,
+   "checked": "2026-12-19T04:11:26.778814+00:00",
+   "total": 3586,
    "count": 0,
    "jobs": []
   },
@@ -55,7 +55,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:19.970109+00:00",
+   "checked": "2026-12-19T04:11:26.825783+00:00",
    "total": 47,
    "count": 0,
    "jobs": []
@@ -66,7 +66,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:20.032755+00:00",
+   "checked": "2026-12-19T04:11:26.871212+00:00",
    "total": 48,
    "count": 0,
    "jobs": []
@@ -77,7 +77,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:20.984875+00:00",
+   "checked": "2026-12-19T04:11:27.626138+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -88,10 +88,18 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:39.537711+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-19T04:11:54.758717+00:00",
+   "total": 36,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
+     "location": "Riyadh, Saudi Arabia",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
+     "posted": "Posted Yesterday",
+     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
+    }
+   ]
   },
   {
    "id": "nike",
@@ -99,7 +107,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:40:53.423042+00:00",
+   "checked": "2026-12-19T04:12:08.627149+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -110,8 +118,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:41:05.907740+00:00",
-   "total": 37,
+   "checked": "2026-12-19T04:12:28.202716+00:00",
+   "total": 40,
    "count": 0,
    "jobs": []
   },
@@ -121,8 +129,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:41:24.443938+00:00",
-   "total": 0,
+   "checked": "2026-12-19T04:12:54.480875+00:00",
+   "total": 40,
    "count": 0,
    "jobs": []
   },
@@ -132,7 +140,7 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:41:38.345305+00:00",
+   "checked": "2026-12-19T04:13:08.305852+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -143,10 +151,18 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:42:01.457725+00:00",
-   "total": 0,
-   "count": 0,
-   "jobs": []
+   "checked": "2026-12-19T04:13:29.535020+00:00",
+   "total": 4,
+   "count": 1,
+   "jobs": [
+    {
+     "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
+     "location": "Athens, Greece",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693",
+     "posted": "Posted 3 Days Ago",
+     "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693"
+    }
+   ]
   },
   {
    "id": "usbank",
@@ -154,18 +170,10 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:42:26.137025+00:00",
-   "total": 80,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "Leadership Development Facilitator",
-     "location": "2 Locations",
-     "url": "https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Charlotte-NC/Leadership-Development-Facilitator_2026-0029857",
-     "posted": "Posted 3 Days Ago",
-     "id": "/job/Charlotte-NC/Leadership-Development-Facilitator_2026-0029857"
-    }
-   ]
+   "checked": "2026-12-19T04:13:51.500688+00:00",
+   "total": 48,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "caterpillar",
@@ -173,8 +181,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:42:46.180832+00:00",
-   "total": 120,
+   "checked": "2026-12-19T04:14:24.212024+00:00",
+   "total": 236,
    "count": 0,
    "jobs": []
   },
@@ -184,7 +192,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-18T21:43:04.694613+00:00",
+   "checked": "2026-12-19T04:14:43.156722+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
