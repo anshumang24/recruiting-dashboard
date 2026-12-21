@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:14:26.211866+00:00",
+ "generated": "2026-12-21T04:26:15.947866+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:00.710537+00:00",
+   "checked": "2026-12-21T04:22:38.158351+00:00",
    "total": 396,
    "count": 2,
    "jobs": [
@@ -33,7 +33,7 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:19.258206+00:00",
+   "checked": "2026-12-21T04:22:57.115877+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -44,8 +44,8 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:19.423724+00:00",
-   "total": 3584,
+   "checked": "2026-12-21T04:22:57.340593+00:00",
+   "total": 3583,
    "count": 0,
    "jobs": []
   },
@@ -55,7 +55,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:19.489972+00:00",
+   "checked": "2026-12-21T04:22:57.426163+00:00",
    "total": 47,
    "count": 0,
    "jobs": []
@@ -66,7 +66,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:19.548661+00:00",
+   "checked": "2026-12-21T04:22:57.505619+00:00",
    "total": 47,
    "count": 0,
    "jobs": []
@@ -77,7 +77,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:20.504035+00:00",
+   "checked": "2026-12-21T04:22:58.535312+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -88,18 +88,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:11:53.317457+00:00",
-   "total": 73,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
-     "location": "Riyadh, Saudi Arabia",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
-     "posted": "Posted 3 Days Ago",
-     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
-    }
-   ]
+   "checked": "2026-12-21T04:23:17.434162+00:00",
+   "total": 0,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "nike",
@@ -107,8 +99,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:12:13.958520+00:00",
-   "total": 53,
+   "checked": "2026-12-21T04:23:37.982762+00:00",
+   "total": 33,
    "count": 0,
    "jobs": []
   },
@@ -118,8 +110,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:12:29.414874+00:00",
-   "total": 20,
+   "checked": "2026-12-21T04:24:06.084312+00:00",
+   "total": 218,
    "count": 0,
    "jobs": []
   },
@@ -129,8 +121,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:12:47.927196+00:00",
-   "total": 0,
+   "checked": "2026-12-21T04:24:35.767115+00:00",
+   "total": 65,
    "count": 0,
    "jobs": []
   },
@@ -140,8 +132,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:13:02.948856+00:00",
-   "total": 20,
+   "checked": "2026-12-21T04:24:58.236967+00:00",
+   "total": 186,
    "count": 0,
    "jobs": []
   },
@@ -151,8 +143,8 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:13:23.970029+00:00",
-   "total": 5,
+   "checked": "2026-12-21T04:25:18.046150+00:00",
+   "total": 10,
    "count": 2,
    "jobs": [
     {
@@ -177,8 +169,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:13:53.722535+00:00",
-   "total": 100,
+   "checked": "2026-12-21T04:25:36.998882+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -188,8 +180,8 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:14:07.646128+00:00",
-   "total": 0,
+   "checked": "2026-12-21T04:25:57.087026+00:00",
+   "total": 120,
    "count": 0,
    "jobs": []
   },
@@ -199,7 +191,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-20T21:14:26.211851+00:00",
+   "checked": "2026-12-21T04:26:15.947833+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
