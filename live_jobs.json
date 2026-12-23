@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T05:05:12.613330+00:00",
+ "generated": "2026-12-23T13:16:54.822306+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,22 +7,22 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:08.381246+00:00",
-   "total": 400,
+   "checked": "2026-12-23T13:13:53.111665+00:00",
+   "total": 399,
    "count": 2,
    "jobs": [
     {
      "title": "Associate- Students & Grads Analyst Program Operations",
      "location": "2 Locations",
      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
-     "posted": "Posted 4 Days Ago",
+     "posted": "Posted 5 Days Ago",
      "id": "/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1"
     },
     {
      "title": "Associate - Students & Grads - Analyst Development Program Delivery",
      "location": "2 Locations",
      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate---Students---Grads---Analyst-Development-Program-Delivery_R1008047-2",
-     "posted": "Posted 4 Days Ago",
+     "posted": "Posted 5 Days Ago",
      "id": "/job/McLean-VA/Associate---Students---Grads---Analyst-Development-Program-Delivery_R1008047-2"
     }
    ]
@@ -33,8 +33,8 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:27.933077+00:00",
-   "total": 20,
+   "checked": "2026-12-23T13:14:11.749346+00:00",
+   "total": 0,
    "count": 0,
    "jobs": []
   },
@@ -44,7 +44,7 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:28.098729+00:00",
+   "checked": "2026-12-23T13:14:11.912748+00:00",
    "total": 3628,
    "count": 0,
    "jobs": []
@@ -55,7 +55,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:28.167297+00:00",
+   "checked": "2026-12-23T13:14:12.025700+00:00",
    "total": 45,
    "count": 0,
    "jobs": []
@@ -66,7 +66,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:28.236810+00:00",
+   "checked": "2026-12-23T13:14:12.092282+00:00",
    "total": 55,
    "count": 0,
    "jobs": []
@@ -77,7 +77,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:29.220762+00:00",
+   "checked": "2026-12-23T13:14:13.061234+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -88,18 +88,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:02:50.570901+00:00",
-   "total": 20,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
-     "location": "Riyadh, Saudi Arabia",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
-     "posted": "Posted 5 Days Ago",
-     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
-    }
-   ]
+   "checked": "2026-12-23T13:14:31.635579+00:00",
+   "total": 0,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "nike",
@@ -107,7 +99,7 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:03:04.488695+00:00",
+   "checked": "2026-12-23T13:14:45.587019+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -118,8 +110,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:03:18.425434+00:00",
-   "total": 0,
+   "checked": "2026-12-23T13:15:01.206095+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -129,7 +121,7 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:03:36.969601+00:00",
+   "checked": "2026-12-23T13:15:19.908123+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -140,7 +132,7 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:03:50.922183+00:00",
+   "checked": "2026-12-23T13:15:33.907549+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -151,7 +143,7 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:04:14.102856+00:00",
+   "checked": "2026-12-23T13:15:57.168857+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -162,8 +154,8 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:04:40.128057+00:00",
-   "total": 40,
+   "checked": "2026-12-23T13:16:22.094948+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -173,7 +165,7 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:04:54.039351+00:00",
+   "checked": "2026-12-23T13:16:36.073547+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -184,7 +176,7 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-23T05:05:12.613316+00:00",
+   "checked": "2026-12-23T13:16:54.822290+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
