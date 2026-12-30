@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:21:42.713895+00:00",
+ "generated": "2026-12-30T13:50:22.687631+00:00",
  "companies": [
   {
    "id": "capitalone",
@@ -7,7 +7,7 @@
    "firm": "Capital One \u2014 Business Analyst ADP",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:00.023333+00:00",
+   "checked": "2026-12-30T13:46:23.190842+00:00",
    "total": 392,
    "count": 2,
    "jobs": [
@@ -15,14 +15,14 @@
      "title": "Associate- Students & Grads Analyst Program Operations",
      "location": "2 Locations",
      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1",
-     "posted": "Posted 11 Days Ago",
+     "posted": "Posted 12 Days Ago",
      "id": "/job/McLean-VA/Associate--Students---Grads-Analyst-Program-Operations_R1008049-1"
     },
     {
      "title": "Associate - Students & Grads - Analyst Development Program Delivery",
      "location": "2 Locations",
      "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate---Students---Grads---Analyst-Development-Program-Delivery_R1008047-2",
-     "posted": "Posted 11 Days Ago",
+     "posted": "Posted 12 Days Ago",
      "id": "/job/McLean-VA/Associate---Students---Grads---Analyst-Development-Program-Delivery_R1008047-2"
     }
    ]
@@ -33,7 +33,7 @@
    "firm": "Duke Energy",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:18.723022+00:00",
+   "checked": "2026-12-30T13:46:42.571389+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
@@ -44,7 +44,7 @@
    "firm": "SpaceX",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:19.010164+00:00",
+   "checked": "2026-12-30T13:46:42.880268+00:00",
    "total": 3631,
    "count": 0,
    "jobs": []
@@ -55,7 +55,7 @@
    "firm": "Fanatics",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:19.071953+00:00",
+   "checked": "2026-12-30T13:46:42.977780+00:00",
    "total": 43,
    "count": 0,
    "jobs": []
@@ -66,7 +66,7 @@
    "firm": "Hudl",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:19.150251+00:00",
+   "checked": "2026-12-30T13:46:43.068700+00:00",
    "total": 56,
    "count": 0,
    "jobs": []
@@ -77,7 +77,7 @@
    "firm": "Sportradar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:19.953715+00:00",
+   "checked": "2026-12-30T13:46:44.009592+00:00",
    "total": 119,
    "count": 0,
    "jobs": []
@@ -88,25 +88,10 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:18:47.985065+00:00",
-   "total": 74,
-   "count": 2,
-   "jobs": [
-    {
-     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
-     "location": "Riyadh, Saudi Arabia",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2",
-     "posted": "Posted 12 Days Ago",
-     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-2"
-    },
-    {
-     "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
-     "location": "Athens, Greece",
-     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1",
-     "posted": "Posted 14 Days Ago",
-     "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693-1"
-    }
-   ]
+   "checked": "2026-12-30T13:47:09.078163+00:00",
+   "total": 20,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "nike",
@@ -114,8 +99,8 @@
    "firm": "Nike \u2014 Data Analyst 1",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:19:06.369704+00:00",
-   "total": 34,
+   "checked": "2026-12-30T13:47:34.605455+00:00",
+   "total": 103,
    "count": 0,
    "jobs": []
   },
@@ -125,8 +110,8 @@
    "firm": "Target",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:19:28.378148+00:00",
-   "total": 91,
+   "checked": "2026-12-30T13:47:52.242326+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -136,8 +121,8 @@
    "firm": "Lowe's",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:19:53.121295+00:00",
-   "total": 69,
+   "checked": "2026-12-30T13:48:17.040593+00:00",
+   "total": 20,
    "count": 0,
    "jobs": []
   },
@@ -147,8 +132,8 @@
    "firm": "General Mills",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:20:12.203164+00:00",
-   "total": 39,
+   "checked": "2026-12-30T13:48:42.751205+00:00",
+   "total": 100,
    "count": 0,
    "jobs": []
   },
@@ -158,15 +143,22 @@
    "firm": "Mastercard \u2014 Launch Program",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:20:33.271460+00:00",
-   "total": 4,
-   "count": 1,
+   "checked": "2026-12-30T13:49:00.635893+00:00",
+   "total": 7,
+   "count": 2,
    "jobs": [
+    {
+     "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
+     "location": "Riyadh, Saudi Arabia",
+     "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1",
+     "posted": "Posted 13 Days Ago",
+     "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1"
+    },
     {
      "title": "Associate Consultant (Performance Analytics), Launch Graduate Program 2027 \u2013 Athens, Greece",
      "location": "Athens, Greece",
      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693",
-     "posted": "Posted 14 Days Ago",
+     "posted": "Posted 15 Days Ago",
      "id": "/job/Athens-Greece/Associate-Consultant--Launch-Graduate-Program-2027---Greece-_R-287693"
     }
    ]
@@ -177,15 +169,15 @@
    "firm": "U.S. Bank",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:21:06.146325+00:00",
-   "total": 98,
+   "checked": "2026-12-30T13:49:37.229639+00:00",
+   "total": 133,
    "count": 1,
    "jobs": [
     {
      "title": "2027 Business Banking Rotational Development Program",
      "location": "2 Locations",
      "url": "https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Gresham-OR/XMLNAME-2027-Business-Banking-Rotational-Development-Program_2026-0039027",
-     "posted": "Posted Yesterday",
+     "posted": "Posted 2 Days Ago",
      "id": "/job/Gresham-OR/XMLNAME-2027-Business-Banking-Rotational-Development-Program_2026-0039027"
     }
    ]
@@ -196,18 +188,10 @@
    "firm": "Caterpillar",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:21:23.550152+00:00",
-   "total": 60,
-   "count": 1,
-   "jobs": [
-    {
-     "title": "2027 Business Development Graduate Program - Field Representative",
-     "location": "Almaty, Almaty (Province)",
-     "url": "https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Almaty-Almaty-Province/XMLNAME-2027-Business-Development-Graduate-Program---Field-Representative_R0000410408",
-     "posted": "Posted 7 Days Ago",
-     "id": "/job/Almaty-Almaty-Province/XMLNAME-2027-Business-Development-Graduate-Program---Field-Representative_R0000410408"
-    }
-   ]
+   "checked": "2026-12-30T13:50:02.934114+00:00",
+   "total": 40,
+   "count": 0,
+   "jobs": []
   },
   {
    "id": "verizon",
@@ -215,13 +199,22 @@
    "firm": "Verizon",
    "ok": true,
    "error": "",
-   "checked": "2026-12-30T05:21:42.713881+00:00",
+   "checked": "2026-12-30T13:50:22.687619+00:00",
    "total": 0,
    "count": 0,
    "jobs": []
   }
  ],
- "new_since_last_run": [],
+ "new_since_last_run": [
+  {
+   "company": "Mastercard (Campus site)",
+   "title": "Associate Analyst, Business Development, Launch Program 2027 \u2013 Saudi Arabia",
+   "location": "Riyadh, Saudi Arabia",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1",
+   "posted": "Posted 13 Days Ago",
+   "id": "/job/Riyadh-Saudi-Arabia/Associate-Analyst--Business-Development--Launch-Program-2027---Saudi-Arabia_R-287596-1"
+  }
+ ],
  "errors": [],
  "manual_only": [
   {
